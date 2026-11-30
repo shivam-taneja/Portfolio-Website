@@ -1,7 +1,7 @@
 export const aboutMeContent = [
   // `${calculateAge('2002-05-31')}-year-old B.Tech graduate from India.`,
   "I ship end-to-end products — idea to something people use.",
-  "Working as an Associate Consultant at KPMG.",
+  "I'm a full stack developer in Bangalore, working as an Associate Consultant at KPMG.",
   // "Currently open to software engineering roles.",
   "Side projects are where I take the biggest swings.",
   "Happy living in the messy middle of product, code, and design.",
