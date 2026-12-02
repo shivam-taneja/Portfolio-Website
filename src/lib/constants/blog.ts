@@ -15,6 +15,27 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    title: "How I built my portfolio",
+    slug: "how-i-built-my-portfolio",
+    href: "/blog/how-i-built-my-portfolio",
+    description:
+      "How I built shivamtaneja.com, my portfolio as a full stack developer. Next.js, MDX, a Groq chat, and what one page list taught me.",
+    dateLabel: "Dec 2, 2026",
+    datePublished: "2026-12-02",
+    keywords: [
+      "Shivam Taneja",
+      "shivam taneja full stack developer",
+      "full stack developer",
+      "shivamtaneja.com",
+      "Next.js portfolio",
+      "Shivam Taneja portfolio",
+    ],
+    tags: ["Next.js", "React", "TypeScript", "Groq"],
+    og: {
+      description: "my portfolio at shivamtaneja.com. how I built it.",
+    },
+  },
+  {
     title: "Building Tiltbot",
     slug: "building-tiltbot",
     href: "/blog/building-tiltbot",
