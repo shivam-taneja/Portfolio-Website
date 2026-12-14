@@ -8,18 +8,19 @@ import JsonLd from "@/components/json-ld";
 import Wrapper from "@/components/wrapper";
 import { CircleDot } from "lucide-react";
 
+const experienceDescription =
+  "Shivam Taneja is a full stack developer and Associate Consultant at KPMG in Bangalore. A timeline of professional roles, companies, and career milestones.";
+
 export const metadata: Metadata = {
   ...defaultMetadata,
   title: "Experience | Shivam Taneja - Full Stack Developer",
-  description:
-    "Detailed professional experience and career journey of Shivam Taneja.",
+  description: experienceDescription,
   alternates: {
     canonical: "https://www.shivamtaneja.com/experience",
   },
   openGraph: {
     title: "Experience | Shivam Taneja - Full Stack Developer",
-    description:
-      "Detailed professional experience and career journey of Shivam Taneja.",
+    description: experienceDescription,
     ...defaultMetadata.openGraph,
     url: "https://www.shivamtaneja.com/experience",
     images: [
@@ -33,8 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: "Experience | Shivam Taneja",
-    description:
-      "Detailed professional experience and career journey of Shivam Taneja.",
+    description: experienceDescription,
     ...defaultMetadata.twitter,
     images: ["/og/experience"],
   },
