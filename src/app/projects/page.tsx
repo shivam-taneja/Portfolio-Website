@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   ...defaultMetadata,
   title: "Projects | Shivam Taneja - Full Stack Developer",
   description:
-    "Explore all projects by Shivam Taneja including web applications, AI tools, and open source contributions.",
+    "Projects by Shivam Taneja, a full stack developer in Bangalore, including web apps, AI tools, and open source work.",
   alternates: {
     canonical: "https://www.shivamtaneja.com/projects",
   },
   openGraph: {
     title: "Projects | Shivam Taneja - Full Stack Developer",
     description:
-      "Explore all projects by Shivam Taneja including web applications, AI tools, and open source contributions.",
+      "Projects by Shivam Taneja, a full stack developer in Bangalore, including web apps, AI tools, and open source work.",
     ...defaultMetadata.openGraph,
     url: "https://www.shivamtaneja.com/projects",
     images: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   twitter: {
     title: "Projects | Shivam Taneja",
     description:
-      "Explore all projects by Shivam Taneja including web applications, AI tools, and open source contributions.",
+      "Projects by Shivam Taneja, a full stack developer in Bangalore, including web apps, AI tools, and open source work.",
     ...defaultMetadata.twitter,
     images: ["/og/projects"],
   },
