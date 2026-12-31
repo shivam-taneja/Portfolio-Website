@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   ...defaultMetadata,
   title: "Mentorship & Judging | Shivam Taneja - Full Stack Developer",
   description:
-    "Explore my contributions as a mentor and judge in various hackathons and tech events.",
+    "Shivam Taneja has mentored and judged at hackathons and tech events, including TechSprint, Hack Energy 2.0, and Hack Day Bengaluru.",
   alternates: {
     canonical: "https://www.shivamtaneja.com/mentorship",
   },
   openGraph: {
     title: "Mentorship & Judging | Shivam Taneja - Full Stack Developer",
     description:
-      "Explore my contributions as a mentor and judge in various hackathons and tech events.",
+      "Shivam Taneja has mentored and judged at hackathons and tech events, including TechSprint, Hack Energy 2.0, and Hack Day Bengaluru.",
     ...defaultMetadata.openGraph,
     url: "https://www.shivamtaneja.com/mentorship",
     images: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   twitter: {
     title: "Mentorship & Judging | Shivam Taneja",
     description:
-      "Explore my contributions as a mentor and judge in various hackathons and tech events.",
+      "Shivam Taneja has mentored and judged at hackathons and tech events, including TechSprint, Hack Energy 2.0, and Hack Day Bengaluru.",
     ...defaultMetadata.twitter,
     images: ["/og/mentorship"],
   },
